@@ -1,0 +1,3 @@
+/Users/madzia/CLionProjects/MRFlightModel/cmake-build-debug/CMakeFiles/MRFlightModel.dir
+/Users/madzia/CLionProjects/MRFlightModel/cmake-build-debug/CMakeFiles/edit_cache.dir
+/Users/madzia/CLionProjects/MRFlightModel/cmake-build-debug/CMakeFiles/rebuild_cache.dir
